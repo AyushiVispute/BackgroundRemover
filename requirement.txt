@@ -1,0 +1,5 @@
+Flask
+rembg
+onnxruntime
+Pillow
+opencv-python
